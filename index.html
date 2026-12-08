@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0a0b0d">
+<title>二狗的江湖 · 隐私政策</title>
+<style>
+  :root {
+    --bg: #0a0b0d;
+    --panel: #121418;
+    --text: #d9d3c6;
+    --muted: #8d8879;
+    --gold: #c9a227;
+    --red: #b03a2e;
+    --line: #23262c;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Songti SC", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+    line-height: 1.85;
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: calc(32px + env(safe-area-inset-top)) 20px calc(60px + env(safe-area-inset-bottom));
+  }
+  header {
+    text-align: center;
+    padding: 18px 0 26px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 28px;
+  }
+  .kicker {
+    letter-spacing: .5em;
+    font-size: 12px;
+    color: var(--gold);
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    margin: 0 0 16px;
+  }
+  .meta {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 2;
+  }
+  .meta b { color: var(--text); font-weight: 500; }
+  h2 {
+    font-size: 17px;
+    color: var(--gold);
+    margin: 34px 0 12px;
+    letter-spacing: .06em;
+    font-weight: 600;
+  }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2em; }
+  li { margin: 6px 0; }
+  strong { color: #efe7d4; font-weight: 600; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 18px;
+    font-size: 14px;
+  }
+  th, td {
+    border: 1px solid var(--line);
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: var(--panel); color: var(--muted); font-weight: 500; }
+  .callout {
+    background: var(--panel);
+    border-left: 3px solid var(--red);
+    padding: 14px 16px;
+    margin: 18px 0;
+    font-size: 14px;
+    color: #c8c2b4;
+  }
+  footer {
+    margin-top: 46px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    text-align: center;
+    font-size: 12px;
+    color: #5f5c55;
+    letter-spacing: .1em;
+  }
+  a { color: var(--gold); text-decoration: none; border-bottom: 1px solid rgba(201,162,39,.35); }
+  a:hover { border-bottom-color: var(--gold); }
+  @media (max-width: 420px) {
+    body { font-size: 15px; }
+    h1 { font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">隐 私 政 策</div>
+    <h1>二狗的江湖</h1>
+    <div class="meta">
+      生效日期：<b>2026-12-08</b><br>
+      开发者：<b>乌萨奇</b><br>
+      联系方式：<b>752947294@qq.com</b>
+    </div>
+  </header>
+
+  <p>我们非常重视你的个人信息保护。本政策说明《二狗的江湖》（以下简称“本游戏”）如何处理与你有关的信息。请你在使用本游戏前仔细阅读。</p>
+
+  <h2>一、我们不收集的信息</h2>
+  <p>本游戏是一款<strong>完全离线运行</strong>的单机文字游戏。我们不收集、不上传、不存储以下任何信息：</p>
+  <ul>
+    <li>你的姓名、手机号、身份证号、邮箱等身份信息</li>
+    <li>你的地理位置</li>
+    <li>你的通讯录、短信、相册、通话记录</li>
+    <li>你的设备标识符（IMEI、Android ID、OAID 等）</li>
+    <li>你的使用行为、点击记录、游戏时长等统计数据</li>
+  </ul>
+  <p>本游戏<strong>不申请</strong>任何系统敏感权限，也<strong>未接入</strong>第三方统计、广告、推送或账号登录 SDK。</p>
+
+  <h2>二、本地存储的信息</h2>
+  <p>为了保存你的游戏进度，本游戏会在<strong>你的设备本地</strong>写入以下数据：</p>
+  <table>
+    <thead>
+      <tr><th>数据</th><th>用途</th><th>存储位置</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>存档进度（章节、属性、背包、已解锁结局）</td><td>让你可以「续前缘」继续游戏</td><td>Android 应用私有目录（WebView localStorage）</td></tr>
+      <tr><td>音效开关等偏好设置</td><td>记住你的设置</td><td>同上</td></tr>
+    </tbody>
+  </table>
+  <p>这些数据：</p>
+  <ul>
+    <li><strong>只存在于你的设备上</strong>，不会上传到任何服务器；</li>
+    <li>卸载本游戏或清除应用数据后会被删除；</li>
+    <li>我们无法远程访问、读取或恢复。</li>
+  </ul>
+
+  <h2>三、信息的对外提供</h2>
+  <p>由于我们不收集任何个人信息，因此<strong>不存在</strong>向第三方提供、转让、公开披露你个人信息的情形。</p>
+
+  <h2>四、未成年人保护</h2>
+  <p>本游戏不含内购、不含广告、不含社交功能，内容为虚构的古代江湖故事，不涉及暴力血腥的写实描绘。我们建议未成年人在监护人指导下使用。</p>
+  <p>如你是未成年人，请在监护人陪同下阅读本政策并使用本游戏。</p>
+
+  <h2>五、你的权利</h2>
+  <p>由于本游戏不收集你的个人信息，你无需行使查询、更正、删除等权利即可完全掌控自己的数据。你随时可以：</p>
+  <ul>
+    <li>在游戏内「存档」面板删除存档；</li>
+    <li>通过系统「设置 → 应用 → 二狗的江湖 → 存储 → 清除数据」删除全部本地数据；</li>
+    <li>卸载本游戏。</li>
+  </ul>
+
+  <h2>六、本政策的更新</h2>
+  <p>如本游戏后续增加联网、广告或统计功能，我们会更新本政策并在游戏内或更新说明中提示。若你在政策更新后继续使用，视为你接受更新后的政策。</p>
+
+  <h2>七、联系我们</h2>
+  <p>如你对本政策有任何疑问、意见或投诉，可通过以下方式联系：</p>
+  <ul>
+    <li>邮箱：<a href="mailto:752947294@qq.com">752947294@qq.com</a></li>
+    <li>开发者：乌萨奇</li>
+  </ul>
+  <p>我们会在 15 个工作日内回复。</p>
+
+  <h2>附：权限说明</h2>
+  <div class="callout">
+    本游戏 <code>AndroidManifest.xml</code> <strong>未声明任何权限</strong>（包括网络权限），全部资源打包在 APK 内，运行时不需要联网。
+  </div>
+
+  <h2>附：第三方组件说明</h2>
+  <table>
+    <thead>
+      <tr><th>组件</th><th>用途</th><th>是否收集信息</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Android System WebView（系统组件）</td><td>渲染游戏页面</td><td>否</td></tr>
+      <tr><td>其他第三方 SDK</td><td>无</td><td>—</td></tr>
+    </tbody>
+  </table>
+
+  <footer>二 狗 的 江 湖 · 乌 萨 奇</footer>
+</div>
+</body>
+</html>
